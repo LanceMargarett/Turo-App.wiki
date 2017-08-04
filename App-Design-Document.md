@@ -42,7 +42,7 @@ The post will go on a page where all requests from all users are being posted. I
 
 I wanted community service to serve as an incentive for the volunteers but I still don't know how to go about it for now... I was thinking about something like with every person that the volunteer helped they get 30 minutes of community service.
 
-I have this one concern for users who might be taking an advantage of the app in a way that they cheat the system by team work where users that are friends with other users will post help requests and the other user volunteers which in return will get the hours for not doing anything.
+I have this one concern for users who might be taking advantage of the app in a way that they cheat the system by team work where users that are friends with other users will post help requests and the other user volunteers which in return will get the hours for not doing anything.
 
 [Back to top ^](#)
 
